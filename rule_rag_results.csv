@@ -1,0 +1,91 @@
+timestamp,run_id,system,query_id,domain,difficulty,docs_retrieved,rules_applied,rules_passed,rules_violated,validation_score,validation_blocked,hallucinated,response_ms,response_snippet
+2026-04-27T08:08:57.694745,RRAG_20260427_080851,Rule_Augmented_RAG,Q-001,climate,easy,3,1,1,0,100.0,False,False,534.52,"According to the context document [KB-001 — Global Temperature Report 2024], the global average temperature in 2024 rose by **1.52 degrees Celsius** above pre-industrial levels."
+2026-04-27T08:09:03.404494,RRAG_20260427_080851,Rule_Augmented_RAG,Q-002,climate,easy,3,1,1,0,100.0,False,False,533.43,"According to the provided context document [KB-001 — Global Temperature Report 2024], July 2024 was recorded as the hottest month at 17.09 degrees Celsius globally. Therefore, July 2024 was the hottes"
+2026-04-27T08:09:13.117376,RRAG_20260427_080851,Rule_Augmented_RAG,Q-003,climate,medium,3,2,2,0,100.0,False,False,535.77,"According to the provided context document [KB-001 — Global Temperature Report 2024], the global average temperature in 2024 rose by 1.52 degrees Celsius above pre-industrial levels.
+
+The Paris Agreem"
+2026-04-27T08:09:22.706005,RRAG_20260427_080851,Rule_Augmented_RAG,Q-004,climate,hard,3,1,1,0,100.0,False,True,566.68,"I'm happy to help! However, I must clarify that the provided context documents do not contain information about the projected cascading effects of a 1.52-degree rise on marine ecosystems.
+
+The context"
+2026-04-27T08:09:33.240752,RRAG_20260427_080851,Rule_Augmented_RAG,Q-005,climate,medium,3,1,1,0,100.0,False,False,535.15,"Based on the provided context documents, there is no direct information that explicitly states a relationship between global warming and extreme weather events in 2024. However, we can infer some info"
+2026-04-27T08:09:43.372119,RRAG_20260427_080851,Rule_Augmented_RAG,Q-006,climate,hard,3,1,1,0,100.0,False,False,483.1,"According to the provided context documents, there is no direct comparison between global temperature records for 2023 and 2024. The Global Temperature Report 2024 only provides information about the "
+2026-04-27T08:09:51.964834,RRAG_20260427_080851,Rule_Augmented_RAG,Q-007,medicine,easy,3,1,1,0,100.0,False,False,552.63,"According to the provided context document [KB-002 — COVID-19 Vaccine Efficacy 2023], mRNA vaccines demonstrated 94.1% efficacy against severe illness in 2023 clinical trials."
+2026-04-27T08:10:10.236331,RRAG_20260427_080851,Rule_Augmented_RAG,Q-008,medicine,easy,3,1,1,0,100.0,False,False,529.84,"According to the provided context document [KB-002 — COVID-19 Vaccine Efficacy 2023], COVID booster doses increased protection by **12%** in immunocompromised patients."
+2026-04-27T08:10:24.302780,RRAG_20260427_080851,Rule_Augmented_RAG,Q-009,medicine,medium,3,2,2,0,100.0,False,False,531.76,"According to the provided context document [KB-002 — COVID-19 Vaccine Efficacy 2023], mRNA vaccines demonstrated a 12% increase in protection for immunocompromised patients who received booster doses."
+2026-04-27T08:10:54.871357,RRAG_20260427_080851,Rule_Augmented_RAG,Q-010,medicine,hard,3,2,2,0,100.0,False,True,544.4,"Based on the provided context documents, specifically [KB-002 — COVID-19 Vaccine Efficacy 2023], we can analyze the cost-benefit profile of COVID booster campaigns as follows:
+
+The mRNA vaccines demon"
+2026-04-27T08:11:16.523245,RRAG_20260427_080851,Rule_Augmented_RAG,Q-011,medicine,medium,3,1,1,0,100.0,False,False,548.83,"The answer is not explicitly stated in the provided context documents. Therefore, I must state that there is no information available on the clinical trial methodology used for 2023 mRNA vaccine studi"
+2026-04-27T08:11:28.832065,RRAG_20260427_080851,Rule_Augmented_RAG,Q-012,medicine,hard,3,2,2,0,100.0,False,False,584.22,"Based on the provided context documents, there is no information that compares mRNA vaccine efficacy across different demographic groups. The only information available is about the overall efficacy o"
+2026-04-27T08:11:47.955340,RRAG_20260427_080851,Rule_Augmented_RAG,Q-013,economics,easy,3,1,1,0,100.0,False,False,564.95,"According to the provided context document [KB-003 — GDP Growth Q3 2024], the US GDP grew at a 2.8% annualized rate in Q3 2024."
+2026-04-27T08:12:16.657674,RRAG_20260427_080851,Rule_Augmented_RAG,Q-014,economics,easy,3,1,1,0,100.0,False,False,544.2,"According to the provided context document [KB-003 — GDP Growth Q3 2024], the EU economy contracted by **0.1%** in Q3 2024. [Rule-Augmented KB: us gdp: 2.8%; eu gdp: -0.1%; china gdp: 4.6%; period: Q3"
+2026-04-27T08:12:49.178808,RRAG_20260427_080851,Rule_Augmented_RAG,Q-015,economics,medium,3,3,3,0,100.0,False,False,511.94,"According to the provided context documents:
+
+* The United States' GDP grew at an annualized rate of 2.8% in Q3 2024.
+* The European Union's economy contracted by 0.1% in the same period.
+* China post"
+2026-04-27T08:13:14.269684,RRAG_20260427_080851,Rule_Augmented_RAG,Q-016,economics,hard,3,2,2,0,100.0,False,False,501.44,"Based on the provided context documents, there is no direct information that explicitly states what factors contributed to the divergence in US and EU GDP in Q3 2024. The only information available is"
+2026-04-27T08:13:28.859096,RRAG_20260427_080851,Rule_Augmented_RAG,Q-017,economics,medium,3,1,1,0,100.0,False,False,549.36,"According to the provided context document [KB-003 — GDP Growth Q3 2024], there is no information on China's historical average growth rate. Therefore, I cannot provide a comparison between China's 4."
+2026-04-27T08:13:59.794039,RRAG_20260427_080851,Rule_Augmented_RAG,Q-018,economics,hard,3,2,2,0,100.0,False,False,589.82,"Based on the provided context documents, I can project the full-year 2024 GDP trajectories as follows:
+
+US GDP:
+Since Q3 2024 saw a growth rate of 2.8% annualised, it is reasonable to assume that the "
+2026-04-27T08:14:20.828871,RRAG_20260427_080851,Rule_Augmented_RAG,Q-019,technology,easy,3,1,1,0,100.0,False,False,541.58,"According to KB-004 — LLM Benchmark Results 2024, GPT-4 scored **86.4%** on the MMLU benchmark."
+2026-04-27T08:14:45.356859,RRAG_20260427_080851,Rule_Augmented_RAG,Q-020,technology,easy,3,1,1,0,100.0,False,False,535.96,"According to the provided context document [KB-004 — LLM Benchmark Results 2024], Gemini Ultra achieved a score of 90.0% on the MMLU benchmark, which is the highest among the three AI models mentioned"
+2026-04-27T08:15:22.126147,RRAG_20260427_080851,Rule_Augmented_RAG,Q-021,technology,medium,3,2,2,0,100.0,False,False,560.21,"According to the provided context documents, the performance of GPT-4, LLaMA-3, and Gemini Ultra on standardized benchmarks can be compared as follows:
+
+* GPT-4 scored 86.4% on MMLU benchmark.
+* LLaMA"
+2026-04-27T08:15:41.391462,RRAG_20260427_080851,Rule_Augmented_RAG,Q-022,technology,hard,3,2,2,0,100.0,False,True,484.77,"According to the provided context document [KB-004 — LLM Benchmark Results 2024], the MMLU benchmark results reveal that GPT-4 scored 86.4% and LLaMA-3 70B scored 82.0%. This suggests that large langu"
+2026-04-27T08:16:02.157211,RRAG_20260427_080851,Rule_Augmented_RAG,Q-023,technology,medium,3,1,1,0,100.0,False,False,528.13,"According to the provided context documents, specifically KB-004 — LLM Benchmark Results 2024:
+
+LLaMA-3 70B scored 82.0% on the MMLU benchmark, while GPT-4 scored 86.4%. Therefore, GPT-4 outperformed "
+2026-04-27T08:16:30.753912,RRAG_20260427_080851,Rule_Augmented_RAG,Q-024,technology,hard,3,2,2,0,100.0,False,False,558.63,"Based on the provided context documents, I can discuss the limitations of MMLU as a benchmark for evaluating real-world AI capability.
+
+One limitation is that MMLU scores are not directly applicable t"
+2026-04-27T08:16:42.331156,RRAG_20260427_080851,Rule_Augmented_RAG,Q-025,space,easy,3,1,1,0,100.0,False,False,573.19,"According to the provided context document [KB-005 — NASA and SpaceX Mission Timeline], NASA's Artemis program targets a lunar landing in **2026**."
+2026-04-27T08:17:00.897495,RRAG_20260427_080851,Rule_Augmented_RAG,Q-026,space,easy,3,1,1,0,100.0,False,False,530.86,"According to the provided context documents, the crewed Mars mission is estimated for 2035. This information can be found in KB-005 — NASA and SpaceX Mission Timeline."
+2026-04-27T08:17:21.226642,RRAG_20260427_080851,Rule_Augmented_RAG,Q-027,space,medium,3,1,1,0,100.0,False,False,554.31,"According to the context document [KB-005 — NASA and SpaceX Mission Timeline], SpaceX Starship completed its first successful orbital test flight in **2024**. [Rule-Augmented KB: artemis date: 2026; m"
+2026-04-27T08:17:32.735276,RRAG_20260427_080851,Rule_Augmented_RAG,Q-028,space,hard,3,2,2,0,100.0,False,True,549.43,"Based on the provided context documents, there is no specific information regarding the technical challenges NASA faces in achieving the 2026 Artemis lunar landing. The context only provides a timelin"
+2026-04-27T08:17:41.449966,RRAG_20260427_080851,Rule_Augmented_RAG,Q-029,space,medium,3,2,2,0,100.0,False,False,569.73,"According to the provided context documents, the timeline for NASA's Artemis program is a lunar landing in 2026. The timeline for the crewed Mars mission is estimated to be 2035.
+
+Therefore, there is "
+2026-04-27T08:17:51.324856,RRAG_20260427_080851,Rule_Augmented_RAG,Q-030,space,hard,3,1,1,0,100.0,False,False,497.7,"According to the provided context documents, there is no direct correlation between the Starship orbital test success in 2024 and the Mars mission timeline. The context only mentions that SpaceX Stars"
+2026-04-27T08:18:19.971155,RRAG_20260427_080851,Rule_Augmented_RAG,Q-031,biology,easy,3,1,1,0,100.0,False,False,561.59,"According to the provided context document [KB-006 — CRISPR Gene Editing Advances], CRISPR-Cas9 therapy achieved a 90% success rate in treating sickle cell disease in 2023 trials."
+2026-04-27T08:18:29.537713,RRAG_20260427_080851,Rule_Augmented_RAG,Q-032,biology,medium,3,1,1,0,100.0,False,False,482.45,"According to the provided context document [KB-006 — CRISPR Gene Editing Advances], the FDA approved the first CRISPR-based treatment in December 2023."
+2026-04-27T08:19:06.656221,RRAG_20260427_080851,Rule_Augmented_RAG,Q-033,biology,hard,3,2,2,0,100.0,False,False,450,"Based on the provided context documents, there is no direct information regarding the ethical implications of FDA-approved CRISPR therapies for genetic diseases. The context only mentions the success "
+2026-04-27T08:19:16.024735,RRAG_20260427_080851,Rule_Augmented_RAG,Q-034,biology,medium,3,2,2,0,100.0,False,False,516.94,"According to the provided context, CRISPR-Cas9 therapy achieved a 90% success rate in treating sickle cell disease in 2023 trials. There is no information available on the success rates of traditional"
+2026-04-27T08:19:24.515845,RRAG_20260427_080851,Rule_Augmented_RAG,Q-035,energy,easy,3,1,1,0,100.0,False,False,505.2,"According to the context document [KB-007 — Renewable Energy Statistics 2024], solar power capacity grew by **38%** globally in 2024."
+2026-04-27T08:19:56.357643,RRAG_20260427_080851,Rule_Augmented_RAG,Q-036,energy,medium,3,1,1,0,100.0,False,False,573.29,"According to the provided context document [KB-007 — Renewable Energy Statistics 2024], wind energy now supplies 18% of global electricity."
+2026-04-27T08:20:25.496772,RRAG_20260427_080851,Rule_Augmented_RAG,Q-037,energy,hard,3,1,1,0,100.0,False,False,565.24,"According to the provided context documents, specifically KB-007 — Renewable Energy Statistics 2024, it is stated that:
+
+""Battery storage costs fell 14% compared to 2023.""
+
+This information does not e"
+2026-04-27T08:20:31.272592,RRAG_20260427_080851,Rule_Augmented_RAG,Q-038,physics,easy,3,1,1,0,100.0,False,False,493.68,"According to KB-009 — Speed of Light and Fundamental Constants, the speed of light in vacuum is exactly:
+
+299,792,458 metres per second."
+2026-04-27T08:20:44.052043,RRAG_20260427_080851,Rule_Augmented_RAG,Q-039,physics,medium,3,1,1,0,100.0,False,False,572.2,"According to the provided context document [KB-009 — Speed of Light and Fundamental Constants], Planck's constant is:
+
+6.626e-34 joule-seconds
+
+Planck's constant is a fundamental constant in quantum m"
+2026-04-27T08:21:02.722892,RRAG_20260427_080851,Rule_Augmented_RAG,Q-040,physics,hard,3,1,1,0,100.0,False,False,501.92,"According to the provided context document [KB-009 — Speed of Light and Fundamental Constants], Avogadros number is 6.022e23 per mole. This indicates that Avogadro's number is a fundamental constant t"
+2026-04-27T08:21:15.695666,RRAG_20260427_080851,Rule_Augmented_RAG,Q-041,population,easy,3,1,1,0,100.0,False,False,536.72,"According to the context document [KB-010 — World Population 2024], the world population reached **8.1 billion** in 2024."
+2026-04-27T08:21:37.141627,RRAG_20260427_080851,Rule_Augmented_RAG,Q-042,population,medium,3,1,1,0,100.0,False,False,528.83,"According to KB-010 — World Population 2024, India surpassed China as the most populous country with 1.44 billion people in 2024."
+2026-04-27T08:22:01.925184,RRAG_20260427_080851,Rule_Augmented_RAG,Q-043,population,hard,3,2,2,0,100.0,False,False,544.35,"Based on the provided context documents, there is no information that specifically addresses the long-term implications of India surpassing China in population. The context only provides statistics on"
+2026-04-27T08:22:08.857739,RRAG_20260427_080851,Rule_Augmented_RAG,Q-044,finance,easy,3,1,1,0,100.0,False,False,571.11,"According to the provided context document [KB-011 — Global Inflation Report 2024], the US inflation rate fell to **2.7%** in 2024 from a peak of 9.1% in 2022."
+2026-04-27T08:22:15.751286,RRAG_20260427_080851,Rule_Augmented_RAG,Q-045,finance,medium,3,1,1,0,100.0,False,False,564.26,"According to the context document [KB-011 — Global Inflation Report 2024], the ECB cut interest rates twice in 2024 to stimulate growth."
+2026-04-27T08:22:40.575081,RRAG_20260427_080851,Rule_Augmented_RAG,Q-046,finance,hard,3,2,2,0,100.0,False,False,553.3,"According to the provided context documents, the US inflation rate fell to 2.7% in 2024, while the UK inflation stood at 3.2%. This indicates that the UK had a higher inflation rate than the US in 202"
+2026-04-27T08:22:47.519849,RRAG_20260427_080851,Rule_Augmented_RAG,Q-047,health,easy,3,1,1,0,100.0,False,False,564.7,"According to the provided context document [KB-012 — Global Life Expectancy Data], the global average life expectancy in 2024 is exactly 73.4 years."
+2026-04-27T08:22:59.464293,RRAG_20260427_080851,Rule_Augmented_RAG,Q-048,health,medium,3,1,1,0,100.0,False,False,558.18,"According to the provided context document [KB-012 — Global Life Expectancy Data], Japan leads with a global average life expectancy of 84.3 years in 2024."
+2026-04-27T08:23:22.099678,RRAG_20260427_080851,Rule_Augmented_RAG,Q-049,health,hard,3,2,2,0,100.0,False,False,516.17,"According to the provided context documents, the gap between Japanese and Sub-Saharan African life expectancy can be attributed to a difference of 21.6 years (84.3 - 62.7). This significant disparity "
+2026-04-27T08:23:40.397552,RRAG_20260427_080851,Rule_Augmented_RAG,Q-050,health,medium,3,2,2,0,100.0,False,False,512.74,"According to the provided context document [KB-012 — Global Life Expectancy Data], the global average life expectancy in 2024 is 73.4 years, and the US stands at 79.1 years. Therefore, the US life exp"
+
+=== SUMMARY ===
+METRIC,VALUE,PAPER_TARGET
+hallucination_rate,8.0,7.9
+factual_accuracy,96.0,96.4
+validation_effectiveness,92.0,93.1
+error_rate,4.0,4.2
+avg_response_ms,538.0,540

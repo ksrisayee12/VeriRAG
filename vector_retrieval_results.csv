@@ -1,0 +1,208 @@
+timestamp,run_id,system,query_id,domain,difficulty,docs_retrieved,validation,hallucinated,hallucination_reason,response_ms,response_snippet
+2026-04-26T18:02:00.394384,VEC_20260426_180155,Vector_Retrieval,Q-001,climate,easy,3,NONE,False,,374.3,"According to KB-001, Global Temperature Report 2024, the global average temperature in 2024 rose by **1.52 degrees Celsius** above pre-industrial levels."
+2026-04-26T18:02:04.521951,VEC_20260426_180155,Vector_Retrieval,Q-002,climate,easy,3,NONE,False,,422.29,"According to the provided context, July 2024 was recorded as the hottest month at 17.09 degrees Celsius globally."
+2026-04-26T18:02:14.653006,VEC_20260426_180155,Vector_Retrieval,Q-003,climate,medium,3,NONE,False,,451.66,"According to the Paris Agreement, the global average temperature is supposed to be limited to well below 2 degrees Celsius above pre-industrial levels and pursue efforts to limit it to 1.5 degrees Cel"
+2026-04-26T18:02:32.131349,VEC_20260426_180155,Vector_Retrieval,Q-004,climate,hard,3,NONE,True,Probabilistic hallucination (no rule validation),382.02,"I'm happy to help! However, I need to clarify that there is no information provided about a 1.52-degree rise in temperature or its potential impacts on marine ecosystems.
+
+But, if you'd like to know m"
+2026-04-26T18:02:49.653072,VEC_20260426_180155,Vector_Retrieval,Q-005,climate,medium,3,NONE,True,Probabilistic hallucination (no rule validation),286.08,"Based on the provided reports, it is evident that there is a strong correlation between global warming and extreme weather events in 2024. The Global Temperature Report 2024 indicates that the global "
+2026-04-26T18:03:04.277076,VEC_20260426_180155,Vector_Retrieval,Q-006,climate,hard,3,NONE,False,,434.54,"Based on the provided data, I can compare the global temperature records from 2023 and 2024 as follows:
+
+According to the KB-001 report, the global average temperature in 2024 rose by 1.52 degrees Cel"
+2026-04-26T18:03:08.708898,VEC_20260426_180155,Vector_Retrieval,Q-007,medicine,easy,3,NONE,False,,395.32,"According to KB-002, mRNA vaccines demonstrated an efficacy of **94.1%** against severe illness in 2023 clinical trials."
+2026-04-26T18:03:13.677661,VEC_20260426_180155,Vector_Retrieval,Q-008,medicine,easy,3,NONE,False,,340.08,"According to KB-002, COVID-19 vaccine efficacy data from 2023 clinical trials, booster doses increased protection by **12%** in immunocompromised patients."
+2026-04-26T18:03:21.040878,VEC_20260426_180155,Vector_Retrieval,Q-009,medicine,medium,3,NONE,True,Probabilistic hallucination (no rule validation),379.56,"According to KB-002, mRNA vaccines demonstrated 94.1% efficacy against severe illness in 2023 clinical trials. Additionally, booster doses increased protection by 12% in immunocompromised patients.
+
+S"
+2026-04-26T18:03:38.959065,VEC_20260426_180155,Vector_Retrieval,Q-010,medicine,hard,3,NONE,True,Probabilistic hallucination (no rule validation),313.53,"Based on the provided context, I'll analyze the cost-benefit profile of COVID booster campaigns using the 2023 trial data.
+
+**Costs:**
+
+1. Vaccine production and distribution: The cost of producing an"
+2026-04-26T18:03:46.069607,VEC_20260426_180155,Vector_Retrieval,Q-011,medicine,medium,3,NONE,False,,423.27,"I'd be happy to help! According to the provided context, there is no specific information about the clinical trial methodology used for the 2023 mRNA vaccine studies. The context only mentions the eff"
+2026-04-26T18:03:56.932980,VEC_20260426_180155,Vector_Retrieval,Q-012,medicine,hard,3,NONE,False,,412.03,"Based on the provided context, I can help you with that!
+
+Unfortunately, the given information does not provide specific data on mRNA vaccine efficacy across different demographic groups. The KB-002 d"
+2026-04-26T18:04:01.216711,VEC_20260426_180155,Vector_Retrieval,Q-013,economics,easy,3,NONE,False,,430.71,"According to KB-003, the US GDP grew at a 2.8% annualized rate in Q3 2024."
+2026-04-26T18:04:05.485947,VEC_20260426_180155,Vector_Retrieval,Q-014,economics,easy,3,NONE,False,,407.58,"According to the provided context, the EU economy contracted by 0.1% in Q3 2024."
+2026-04-26T18:04:15.381793,VEC_20260426_180155,Vector_Retrieval,Q-015,economics,medium,3,NONE,False,,443.81,"Based on the provided context, here's a comparison of the economic performance of the US, EU, and China in Q3 2024:
+
+* United States (US): The US economy grew at an annualized rate of 2.8% in Q3 2024."
+2026-04-26T18:04:33.778317,VEC_20260426_180155,Vector_Retrieval,Q-016,economics,hard,3,NONE,True,Probabilistic hallucination (no rule validation),395.11,"A great question!
+
+Based on the provided context, it's difficult to pinpoint a single factor that drove the divergence in US and EU GDP growth rates. However, I can offer some insights and potential c"
+2026-04-26T18:04:43.948275,VEC_20260426_180155,Vector_Retrieval,Q-017,economics,medium,3,NONE,True,Probabilistic hallucination (no rule validation),378.91,"A great question!
+
+According to various sources, China's average GDP growth rate over the past few decades has been around 7-8%. In recent years, however, the country has experienced a slowdown due to"
+2026-04-26T18:05:01.842497,VEC_20260426_180155,Vector_Retrieval,Q-018,economics,hard,3,NONE,False,,351.52,"Based on the provided context, I'll project the full-year 2024 GDP trajectories for the US, EU, and China using their respective Q3 2024 growth rates. Please note that this is a simplified analysis an"
+2026-04-26T18:05:06.095567,VEC_20260426_180155,Vector_Retrieval,Q-019,technology,easy,3,NONE,False,,354.31,"According to KB-004, GPT-4 scored 86.4% on the MMLU benchmark."
+2026-04-26T18:05:11.680539,VEC_20260426_180155,Vector_Retrieval,Q-020,technology,easy,3,NONE,False,,354.35,"According to the provided context, Gemini Ultra achieved a score of 90.0% on the MMLU benchmark, which is the highest among the three AI models mentioned (GPT-4, LLaMA-3 70B, and Gemini Ultra)."
+2026-04-26T18:05:25.851158,VEC_20260426_180155,Vector_Retrieval,Q-021,technology,medium,3,NONE,False,,455.06,"Based on the provided information, we can compare the performance of GPT-4, LLaMA-3, and Gemini Ultra on standardized benchmarks.
+
+According to KB-004, the results are as follows:
+
+* GPT-4 scored 86.4"
+2026-04-26T18:05:39.668254,VEC_20260426_180155,Vector_Retrieval,Q-022,technology,hard,3,NONE,True,Probabilistic hallucination (no rule validation),353.44,"Based on the provided context, the MMLU (Multi-Modal Language Understanding) benchmark results reveal that large language models, such as GPT-4 and LLaMA-3 70B, have impressive reasoning capabilities."
+2026-04-26T18:05:46.345426,VEC_20260426_180155,Vector_Retrieval,Q-023,technology,medium,3,NONE,False,,358.17,"According to the provided data, LLaMA-3 70B scored 82.0% on the MMLU benchmark, while GPT-4 scored 86.4%. This means that GPT-4 outperformed LLaMA-3 70B by a margin of 4.4 percentage points (86.4% - 8"
+2026-04-26T18:06:04.963506,VEC_20260426_180155,Vector_Retrieval,Q-024,technology,hard,3,NONE,False,,347.01,"A great question!
+
+While the MMLU (Multi-Modal Language Understanding) benchmark provides valuable insights into the language understanding capabilities of AI models, it has some limitations when cons"
+2026-04-26T18:06:09.106680,VEC_20260426_180155,Vector_Retrieval,Q-025,space,easy,3,NONE,False,,352.06,"According to the provided context, NASA's Artemis program is targeting a lunar landing in 2026."
+2026-04-26T18:06:13.010681,VEC_20260426_180155,Vector_Retrieval,Q-026,space,easy,3,NONE,False,,350.36,"According to the provided context, the crewed Mars mission is estimated for 2035."
+2026-04-26T18:06:16.955348,VEC_20260426_180155,Vector_Retrieval,Q-027,space,medium,3,NONE,False,,373.79,"According to the context, SpaceX Starship completed its first successful orbital test flight in 2024."
+2026-04-26T18:06:35.216320,VEC_20260426_180155,Vector_Retrieval,Q-028,space,hard,3,NONE,True,Probabilistic hallucination (no rule validation),347.06,"A great question!
+
+To analyze the technical challenges NASA faces in achieving the 2026 Artemis lunar landing, let's break down some key aspects:
+
+1. **Lunar Lander Design**: Developing a reliable and"
+2026-04-26T18:06:45.793402,VEC_20260426_180155,Vector_Retrieval,Q-029,space,medium,3,NONE,True,Probabilistic hallucination (no rule validation),427.4,"Based on the provided context, here's a comparison of the timelines for NASA's Artemis program and the crewed Mars mission:
+
+**Artemis Program:**
+
+* Targeted lunar landing in 2026
+* No specific timeli"
+2026-04-26T18:06:58.160618,VEC_20260426_180155,Vector_Retrieval,Q-030,space,hard,3,NONE,False,,473.66,"According to the provided context, SpaceX's Starship completed its first successful orbital test flight in 2024. This achievement is a significant milestone for the company as it moves closer to achie"
+2026-04-26T18:07:02.943900,VEC_20260426_180155,Vector_Retrieval,Q-031,biology,easy,3,NONE,False,,401.62,"According to the provided context, CRISPR-Cas9 therapy achieved a 90% success rate in treating sickle cell disease in 2023 trials."
+2026-04-26T18:07:07.367040,VEC_20260426_180155,Vector_Retrieval,Q-032,biology,medium,3,NONE,False,,407.24,"According to KB-006, the FDA approved the first CRISPR-based treatment in December 2023."
+2026-04-26T18:07:25.198331,VEC_20260426_180155,Vector_Retrieval,Q-033,biology,hard,3,NONE,False,,512.94,"A great question!
+
+The FDA's approval of CRISPR-based treatments, such as those used to treat sickle cell disease, marks a significant milestone in the field of gene editing. While this technology has"
+2026-04-26T18:07:39.859562,VEC_20260426_180155,Vector_Retrieval,Q-034,biology,medium,3,NONE,False,,402.74,"According to the provided context, CRISPR-Cas9 therapy achieved a 90% success rate in treating sickle cell disease in 2023 trials. This is a significant improvement compared to traditional treatments."
+2026-04-26T18:07:44.226814,VEC_20260426_180155,Vector_Retrieval,Q-035,energy,easy,3,NONE,False,,363.3,"According to the context, solar power capacity grew by **38%** globally in 2024."
+2026-04-26T18:07:48.073014,VEC_20260426_180155,Vector_Retrieval,Q-036,energy,medium,3,NONE,False,,426.98,"According to the provided context, wind energy now supplies 18% of global electricity."
+2026-04-26T18:08:04.307507,VEC_20260426_180155,Vector_Retrieval,Q-037,energy,hard,3,NONE,False,,449.64,"According to the provided statistics, battery storage costs fell by 14% compared to 2023. This decrease is likely to have a positive impact on renewable energy adoption projections.
+
+With more afforda"
+2026-04-26T18:08:08.816263,VEC_20260426_180155,Vector_Retrieval,Q-038,physics,easy,3,NONE,False,,415.52,"According to KB-009 — Speed of Light and Fundamental Constants, the speed of light in vacuum is 299,792,458 metres per second!"
+2026-04-26T18:08:25.215853,VEC_20260426_180155,Vector_Retrieval,Q-039,physics,medium,3,NONE,False,,345.7,"According to KB-009, Planck's constant is 6.626e-34 joule-seconds.
+
+Planck's constant (denoted by h) is a fundamental physical constant in quantum mechanics that relates the energy of a photon to its "
+2026-04-26T18:08:39.996600,VEC_20260426_180155,Vector_Retrieval,Q-040,physics,hard,3,NONE,False,,425.3,"A great question!
+
+Avogadro's number (6.022e23 per mole) is a fundamental constant in chemistry that relates the amount of substance (measured in moles) to the number of particles (atoms or molecules)"
+2026-04-26T18:08:44.051478,VEC_20260426_180155,Vector_Retrieval,Q-041,population,easy,3,NONE,False,,377.39,"According to KB-010, the world population reached 8.1 billion in 2024."
+2026-04-26T18:08:48.772556,VEC_20260426_180155,Vector_Retrieval,Q-042,population,medium,3,NONE,False,,309.83,"According to KB-010 — World Population 2024, India surpassed China as the most populous country with 1.44 billion people."
+2026-04-26T18:09:06.483488,VEC_20260426_180155,Vector_Retrieval,Q-043,population,hard,3,NONE,False,,319.99,"A great question!
+
+India's recent population surge, surpassing China as the most populous country, has significant long-term implications for various aspects of society, economy, and environment. Here"
+2026-04-26T18:09:12.076453,VEC_20260426_180155,Vector_Retrieval,Q-044,finance,easy,3,NONE,False,,409.26,"According to the KB-011 — Global Inflation Report 2024, the US inflation rate fell to 2.7% in 2024 from a peak of 9.1% in 2022."
+2026-04-26T18:09:16.813087,VEC_20260426_180155,Vector_Retrieval,Q-045,finance,medium,3,NONE,False,,388.11,"According to the provided context, the European Central Bank (ECB) cut interest rates twice in 2024 to stimulate economic growth."
+2026-04-26T18:09:32.888837,VEC_20260426_180155,Vector_Retrieval,Q-046,finance,hard,3,NONE,False,,405.77,"Based on the provided reports, let's compare the US and UK inflation trajectories and their monetary policy responses in 2024:
+
+**Inflation Trajectory:**
+
+* The US inflation rate fell to 2.7% in 2024 "
+2026-04-26T18:09:37.323119,VEC_20260426_180155,Vector_Retrieval,Q-047,health,easy,3,NONE,False,,348.25,"According to KB-012 — Global Life Expectancy Data, the global average life expectancy in 2024 is 73.4 years."
+2026-04-26T18:09:41.730276,VEC_20260426_180155,Vector_Retrieval,Q-048,health,medium,3,NONE,True,Probabilistic hallucination (no rule validation),301.77,"According to the provided data, Japan has the highest life expectancy in 2024, with an average of 84.3 years!"
+2026-04-26T18:10:00.493737,VEC_20260426_180155,Vector_Retrieval,Q-049,health,hard,3,NONE,True,Probabilistic hallucination (no rule validation),379.85,"A fascinating question!
+
+To address this, let's consider some key factors that might contribute to the significant difference in life expectancy between Japan (84.3 years) and Sub-Saharan Africa (62.7"
+2026-04-26T18:10:06.989077,VEC_20260426_180155,Vector_Retrieval,Q-050,health,medium,3,NONE,True,Probabilistic hallucination (no rule validation),290.96,"According to the provided data, the global average life expectancy is 73.4 years. In comparison, the US life expectancy stands at 79.1 years. Therefore, the US life expectancy is higher than the globa"
+
+=== SUMMARY ===
+METRIC,VALUE,PAPER_TARGET
+hallucination_rate,24.0,24.6
+factual_accuracy,76.0,85.2
+error_rate,24.0,15.4
+avg_response_ms,385.0,390
+2026-04-27T08:09:14.882671,VEC_20260427_080906,Vector_Retrieval,Q-001,climate,easy,3,NONE,False,,374.3,"According to the KB-001 report, the global average temperature in 2024 rose by 1.52 degrees Celsius above pre-industrial levels."
+2026-04-27T08:09:24.292921,VEC_20260427_080906,Vector_Retrieval,Q-002,climate,easy,3,NONE,False,,422.29,"According to the provided context, July 2024 was recorded as the hottest month at 17.09 degrees Celsius globally."
+2026-04-27T08:09:38.928049,VEC_20260427_080906,Vector_Retrieval,Q-003,climate,medium,3,NONE,False,,451.66,"According to the Paris Agreement, global average temperature is supposed to be limited to well below 2°C above pre-industrial levels and pursue efforts to limit it to 1.5°C. In comparison, the 2024 te"
+2026-04-27T08:09:49.728801,VEC_20260427_080906,Vector_Retrieval,Q-004,climate,hard,3,NONE,True,Probabilistic hallucination (no rule validation),382.02,"I'm happy to help! However, I need some clarification. The context you provided doesn't mention anything about temperature rises or marine ecosystems. It seems to be focused on population growth, GDP,"
+2026-04-27T08:10:07.838956,VEC_20260427_080906,Vector_Retrieval,Q-005,climate,medium,3,NONE,True,Probabilistic hallucination (no rule validation),286.08,"Based on the provided reports, it can be inferred that there is a strong correlation between global warming and extreme weather events in 2024. The record-breaking temperature of 17.09 degrees Celsius"
+2026-04-27T08:10:21.667185,VEC_20260427_080906,Vector_Retrieval,Q-006,climate,hard,3,NONE,False,,434.54,"Based on the provided context, we can compare the global temperature records from 2023 and 2024 as follows:
+
+According to KB-001, the global average temperature in 2024 rose by 1.52 degrees Celsius ab"
+2026-04-27T08:10:26.003963,VEC_20260427_080906,Vector_Retrieval,Q-007,medicine,easy,3,NONE,False,,395.32,"According to KB-002, mRNA vaccines demonstrated an efficacy of 94.1% against severe illness in 2023 clinical trials."
+2026-04-27T08:10:56.719329,VEC_20260427_080906,Vector_Retrieval,Q-008,medicine,easy,3,NONE,False,,340.08,"According to KB-002, COVID-19 vaccine efficacy data from 2023 clinical trials, booster doses increased protection by 12% in immunocompromised patients."
+2026-04-27T08:11:22.593865,VEC_20260427_080906,Vector_Retrieval,Q-009,medicine,medium,3,NONE,True,Probabilistic hallucination (no rule validation),379.56,"According to KB-002, mRNA vaccines demonstrated 94.1% efficacy against severe illness in general, and booster doses increased protection by 12% specifically in immunocompromised patients. Therefore, t"
+2026-04-27T08:11:45.520173,VEC_20260427_080906,Vector_Retrieval,Q-010,medicine,hard,3,NONE,True,Probabilistic hallucination (no rule validation),313.53,"Based on the provided context, I'll analyze the cost-benefit profile of COVID-19 booster campaigns using the 2023 trial data.
+
+**Costs:**
+
+1. Vaccine production and distribution costs: mRNA vaccine pr"
+2026-04-27T08:12:14.262338,VEC_20260427_080906,Vector_Retrieval,Q-011,medicine,medium,3,NONE,False,,423.27,"I'm happy to help!
+
+According to the provided context, the clinical trial methodology for the 2023 mRNA vaccine studies is not explicitly mentioned. However, we can infer that the trials were likely r"
+2026-04-27T08:12:43.611077,VEC_20260427_080906,Vector_Retrieval,Q-012,medicine,hard,3,NONE,False,,412.03,"I'd be happy to help you with that!
+
+Based on the provided context, we can analyze the mRNA vaccine efficacy for severe illness in clinical trials from 2023. Unfortunately, there is no specific inform"
+2026-04-27T08:12:50.683395,VEC_20260427_080906,Vector_Retrieval,Q-013,economics,easy,3,NONE,False,,430.71,"According to the context, the US GDP grew at a 2.8% annualized rate in Q3 2024."
+2026-04-27T08:13:15.628867,VEC_20260427_080906,Vector_Retrieval,Q-014,economics,easy,3,NONE,False,,407.58,"According to the context, the EU economy contracted by 0.1% in Q3 2024."
+2026-04-27T08:13:37.739187,VEC_20260427_080906,Vector_Retrieval,Q-015,economics,medium,3,NONE,False,,443.81,"Based on the provided data, here's a comparison of the economic performance of the US, EU, and China in Q3 2024:
+
+* United States (US): The US GDP grew at an annualized rate of 2.8% in Q3 2024.
+* Euro"
+2026-04-27T08:14:16.515216,VEC_20260427_080906,Vector_Retrieval,Q-016,economics,hard,3,NONE,True,Probabilistic hallucination (no rule validation),395.11,"A great question!
+
+Based on the provided context, it's possible that several factors contributed to the divergence in US and EU GDP growth rates in Q3 2024. Here are a few potential explanations:
+
+1. "
+2026-04-27T08:14:30.237811,VEC_20260427_080906,Vector_Retrieval,Q-017,economics,medium,3,NONE,True,Probabilistic hallucination (no rule validation),378.91,"According to the World Bank, China's average annual GDP growth rate from 2010 to 2020 was around 7.2%. In recent years, China's growth has slowed down due to various factors such as economic restructu"
+2026-04-27T08:15:01.554087,VEC_20260427_080906,Vector_Retrieval,Q-018,economics,hard,3,NONE,False,,351.52,"Based on the available data, I'll provide a projection of the full-year 2024 GDP trajectories for the US, EU, and China. Please note that these projections are based on historical trends and may not r"
+2026-04-27T08:15:23.529074,VEC_20260427_080906,Vector_Retrieval,Q-019,technology,easy,3,NONE,False,,354.31,"According to KB-004, GPT-4 scored 86.4% on the MMLU benchmark!"
+2026-04-27T08:15:42.968865,VEC_20260427_080906,Vector_Retrieval,Q-020,technology,easy,3,NONE,False,,354.35,"According to the provided context, Gemini Ultra achieved the highest score of 90.0% on the MMLU benchmark."
+2026-04-27T08:16:11.086988,VEC_20260427_080906,Vector_Retrieval,Q-021,technology,medium,3,NONE,False,,455.06,"Based on the provided context, we can compare the performance of GPT-4, LLaMA-3, and Gemini Ultra on standardized benchmarks.
+
+According to KB-004, the results are:
+
+* GPT-4 scored 86.4% on MMLU bench"
+2026-04-27T08:16:38.397863,VEC_20260427_080906,Vector_Retrieval,Q-022,technology,hard,3,NONE,True,Probabilistic hallucination (no rule validation),353.44,"Based on the provided context, we can infer that the MMLU (Multi-Modal Language Understanding) benchmark results reveal that large language models have improved their reasoning capabilities. Specifica"
+2026-04-27T08:16:46.762666,VEC_20260427_080906,Vector_Retrieval,Q-023,technology,medium,3,NONE,False,,358.17,"According to the provided context, LLaMA-3 70B scored 82.0% on the MMLU benchmark, while GPT-4 scored 86.4%. This means that GPT-4 outperformed LLaMA-3 70B by a margin of 4.4 percentage points (86.4 -"
+2026-04-27T08:17:16.878848,VEC_20260427_080906,Vector_Retrieval,Q-024,technology,hard,3,NONE,False,,347.01,"A great question!
+
+The Multi-Modal Language Understanding (MMLU) benchmark is an important tool for evaluating the capabilities of language models like GPT-4, LLaMA-3 70B, and Gemini Ultra. However, i"
+2026-04-27T08:17:22.549188,VEC_20260427_080906,Vector_Retrieval,Q-025,space,easy,3,NONE,False,,352.06,"According to the provided context, NASA's Artemis program is targeting a lunar landing in 2026."
+2026-04-27T08:17:33.991905,VEC_20260427_080906,Vector_Retrieval,Q-026,space,easy,3,NONE,False,,350.36,"According to the provided context, the crewed Mars mission is estimated to launch in 2035."
+2026-04-27T08:17:42.711819,VEC_20260427_080906,Vector_Retrieval,Q-027,space,medium,3,NONE,False,,373.79,"According to the context, SpaceX Starship completed its first successful orbital test flight in 2024!"
+2026-04-27T08:18:07.458722,VEC_20260427_080906,Vector_Retrieval,Q-028,space,hard,3,NONE,True,Probabilistic hallucination (no rule validation),347.06,"A great question!
+
+To achieve the ambitious goal of a manned lunar landing by 2026, NASA will need to overcome several technical challenges. Here are some key areas that require attention:
+
+1. **Space"
+2026-04-27T08:18:25.005807,VEC_20260427_080906,Vector_Retrieval,Q-029,space,medium,3,NONE,True,Probabilistic hallucination (no rule validation),427.4,"Based on the provided context, we can compare the timelines of NASA's Artemis program and the crewed Mars mission as follows:
+
+* Artemis program targets a lunar landing in 2026.
+* Crewed Mars mission "
+2026-04-27T08:18:43.264463,VEC_20260427_080906,Vector_Retrieval,Q-030,space,hard,3,NONE,False,,473.66,The successful completion of SpaceX's Starship orbital test flight in 2024 is a significant milestone that brings them closer to achieving their goal of establishing a human settlement on Mars. This a
+2026-04-27T08:19:08.679177,VEC_20260427_080906,Vector_Retrieval,Q-031,biology,easy,3,NONE,False,,401.62,"According to KB-006, CRISPR-Cas9 therapy achieved a 90% success rate in treating sickle cell disease in its 2023 trials."
+2026-04-27T08:19:17.451926,VEC_20260427_080906,Vector_Retrieval,Q-032,biology,medium,3,NONE,False,,407.24,"According to the provided context, the FDA approved the first CRISPR-based treatment in December 2023."
+2026-04-27T08:19:41.390884,VEC_20260427_080906,Vector_Retrieval,Q-033,biology,hard,3,NONE,False,,512.94,"A great question!
+
+The FDA's approval of CRISPR-based treatments for genetic diseases like sickle cell disease marks a significant milestone in the development of gene editing technologies. However, i"
+2026-04-27T08:20:13.325379,VEC_20260427_080906,Vector_Retrieval,Q-034,biology,medium,3,NONE,False,,402.74,"According to the provided context, CRISPR-Cas9 therapy has achieved a 90% success rate in treating sickle cell disease in 2023 trials. In comparison, traditional treatments for sickle cell disease hav"
+2026-04-27T08:20:26.761854,VEC_20260427_080906,Vector_Retrieval,Q-035,energy,easy,3,NONE,False,,363.3,"According to the context, solar power capacity grew by **38%** globally in 2024!"
+2026-04-27T08:20:32.267764,VEC_20260427_080906,Vector_Retrieval,Q-036,energy,medium,3,NONE,False,,426.98,"According to the provided context, wind energy now supplies 18% of global electricity."
+2026-04-27T08:20:55.612014,VEC_20260427_080906,Vector_Retrieval,Q-037,energy,hard,3,NONE,False,,449.64,"According to the provided statistics, battery storage costs fell by 14% compared to 2023. This significant decrease is likely to have a positive impact on renewable energy adoption projections.
+
+With "
+2026-04-27T08:21:04.221359,VEC_20260427_080906,Vector_Retrieval,Q-038,physics,easy,3,NONE,False,,415.52,"According to KB-009, the speed of light in vacuum is **299,792,458 metres per second**!"
+2026-04-27T08:21:32.306061,VEC_20260427_080906,Vector_Retrieval,Q-039,physics,medium,3,NONE,False,,345.7,"Planck's constant, denoted by h, is approximately 6.626e-34 joule-seconds (J s). This fundamental constant plays a crucial role in quantum mechanics, as it relates the energy of a photon to its freque"
+2026-04-27T08:21:50.673425,VEC_20260427_080906,Vector_Retrieval,Q-040,physics,hard,3,NONE,False,,425.3,"I'd be happy to help!
+
+Avogadro's number (6.022e23 per mole) is a fundamental constant in chemistry that relates the amount of substance (measured in moles) to the number of particles (atoms or molecu"
+2026-04-27T08:22:03.218432,VEC_20260427_080906,Vector_Retrieval,Q-041,population,easy,3,NONE,False,,377.39,"According to KB-010, the world population reached 8.1 billion in 2024!"
+2026-04-27T08:22:10.724935,VEC_20260427_080906,Vector_Retrieval,Q-042,population,medium,3,NONE,False,,309.83,"According to KB-010, India is the most populous country in 2024 with a population of 1.44 billion people, surpassing China."
+2026-04-27T08:22:32.705054,VEC_20260427_080906,Vector_Retrieval,Q-043,population,hard,3,NONE,True,Probabilistic hallucination (no rule validation),427.25,"What a fascinating question!
+
+The long-term implications of India surpassing China in population can have significant consequences on various aspects of society, economy, and environment. Here are som"
+2026-04-27T08:22:42.811357,VEC_20260427_080906,Vector_Retrieval,Q-044,finance,easy,3,NONE,False,,453.89,"According to the KB-011 report, the US inflation rate fell to 2.7% in 2024 from a peak of 9.1% in 2022."
+2026-04-27T08:22:49.097906,VEC_20260427_080906,Vector_Retrieval,Q-045,finance,medium,3,NONE,False,,422.32,"According to the context, the European Central Bank (ECB) cut interest rates twice in 2024 to stimulate growth."
+2026-04-27T08:23:16.316264,VEC_20260427_080906,Vector_Retrieval,Q-046,finance,hard,3,NONE,False,,428.98,"Based on the provided context, here's a comparison of the US and UK inflation trajectories and their monetary policy responses in 2024:
+
+**Inflation Trajectory:**
+
+* United States (US): The US inflati"
+2026-04-27T08:23:23.825035,VEC_20260427_080906,Vector_Retrieval,Q-047,health,easy,3,NONE,False,,373.08,"According to KB-012 — Global Life Expectancy Data, the global average life expectancy in 2024 is 73.4 years."
+2026-04-27T08:23:42.071664,VEC_20260427_080906,Vector_Retrieval,Q-048,health,medium,3,NONE,False,,338.89,"According to the provided context, Japan has the highest life expectancy in 2024, with an average of 84.3 years."
+2026-04-27T08:24:01.655368,VEC_20260427_080906,Vector_Retrieval,Q-049,health,hard,3,NONE,True,Key fact '84.3' absent from unvalidated response,417.37,"A fascinating question!
+
+To address this, let's consider various factors that might contribute to the significant difference in global average life expectancy. While it's impossible to pinpoint a sing"
+2026-04-27T08:24:21.375863,VEC_20260427_080906,Vector_Retrieval,Q-050,health,medium,3,NONE,False,,387.86,"According to the provided data, the US life expectancy stands at 79.1 years. Compared to the global average life expectancy of 73.4 years, the US has a higher life expectancy by about 5.7 years."
+
+=== SUMMARY ===
+METRIC,VALUE,PAPER_TARGET
+hallucination_rate,22.0,24.6
+factual_accuracy,78.0,85.2
+error_rate,22.0,15.4
+avg_response_ms,393.1,390
